@@ -5,24 +5,19 @@ import (
 	"fmt"
 	"log"
 	"os"
-	"slices"
-	"maps"
 )
 
 func main() {
-	// fmt.Println("AOC 2026 in Golang")
-	// lines, err := readFile("./data/day1.txt")
-	// if err != nil {
-	// 	fmt.Println(err)
-	// }
-	// fmt.Println(lines)
-
-	scores := map[string]int{"Charlie": 85, "Alice": 95, "Bob": 90}
-
-	// Extract and sort keys in one step
-	for _, k := range slices.Sorted(maps.Keys(scores)) {
-		fmt.Printf("%s: %d\n", k, scores[k])
+	data, err := readFile("./data/day1.txt")
+	if err != nil {
+		fmt.Println("Error reading file", err)
+		os.Exit(1)
 	}
+	// Day 1
+	total_1 := day1_findTopThree(data)
+	fmt.Println(total_1)
+	total_2 := day1_findBottomThree(data)
+	fmt.Println(total_2)
 }
 
 func readFile(fileName string) ([]string, error) {
