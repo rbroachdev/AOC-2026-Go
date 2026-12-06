@@ -10,7 +10,7 @@ type IDEntry struct {
 	count int
 }
 
-func day1_findTopThree(fileData []string) int {
+func day1_part1(fileData []string) int {
 	idsMap := formatDataAsMap(fileData)
 	idsSlice := convertMapToSlice(idsMap)
 
@@ -27,7 +27,7 @@ func day1_findTopThree(fileData []string) int {
 	return first * second * third
 }
 
-func day1_findBottomThree(fileData []string) int {
+func day1_part2(fileData []string) int {
 	idsMap := formatDataAsMap(fileData)
 	idsSlice := convertMapToSlice(idsMap)
 
