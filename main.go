@@ -8,16 +8,13 @@ import (
 )
 
 func main() {
-	data, err := readFile("./data/day1.txt")
+	data, err := readFile("./data/day2.txt")
 	if err != nil {
 		fmt.Println("Error reading file", err)
 		os.Exit(1)
 	}
-	// Day 1
-	total_1 := day1_findTopThree(data)
-	fmt.Println(total_1)
-	total_2 := day1_findBottomThree(data)
-	fmt.Println(total_2)
+	_ = data
+
 }
 
 func readFile(fileName string) ([]string, error) {
